@@ -1,0 +1,7 @@
+# Copy to terraform.tfvars and fill in your values
+databricks_host   = "https://<your-workspace>"
+databricks_token  = "<your-pat>"
+spark_version     = "14.3.x-gpu-ml-scala2.12"
+node_type_id      = "g5.xlarge"
+num_workers       = 1
+github_repo_url   = "https://github.com/<org>/<repo>"

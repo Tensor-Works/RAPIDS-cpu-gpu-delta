@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Spark / Databricks
+.metastore/
+.sparkStaging/
+derby.log
+*._SUCCESS*
+*.crc
+
+# Results / data
+data/*
+data_out/*
+results/*
+!results/.keep
+
+# Terraform
+infra/.terraform/
+infra/terraform.tfstate
+infra/terraform.tfstate.*
+infra/*.tfplan
